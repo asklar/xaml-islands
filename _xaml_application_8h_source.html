@@ -220,7 +220,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  }</div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span></div>
 <div class="foldopen" id="foldopen00126" data-start="{" data-end="}">
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="namespacecppxaml.html#a75a1b91815b9a6680a95deb04a805e24">  126</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="namespacecppxaml.html#a75a1b91815b9a6680a95deb04a805e24">InitializeWinUI</a>(uint8_t minorVersion = 8) {</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="namespacecppxaml.html#a75a1b91815b9a6680a95deb04a805e24">  126</a></span>  <span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespacecppxaml.html#a75a1b91815b9a6680a95deb04a805e24">InitializeWinUI</a>(uint8_t minorVersion = 8) {</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    <span class="keywordflow">if</span> (details::g_winUIDepId == <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>      PACKAGE_VERSION minVersion{};</div>
@@ -242,7 +242,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 </div>
 <div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span></div>
 <div class="foldopen" id="foldopen00149" data-start="{" data-end="}">
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno"><a class="line" href="namespacecppxaml.html#a7280a127fba451462558d3e35f2e3583">  149</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="namespacecppxaml.html#a7280a127fba451462558d3e35f2e3583">UninitializeWinUI</a>() {</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno"><a class="line" href="namespacecppxaml.html#a7280a127fba451462558d3e35f2e3583">  149</a></span>  <span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespacecppxaml.html#a7280a127fba451462558d3e35f2e3583">UninitializeWinUI</a>() {</div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    winrt::check_hresult(RemovePackageDependency(details::g_ctx));</div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <span class="comment">// should HeapFree g_winUIDepId - but do it in a refcounted way</span></div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  }</div>

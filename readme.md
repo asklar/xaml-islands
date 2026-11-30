@@ -297,7 +297,7 @@ Things you'll need to worry about:
   <Target Name="_UnpackagedWin32GenerateAdditionalWinmdManifests" Inputs="@(_UnpackagedWin32WinmdManifest.WinMDPath)" Outputs="@(_UnpackagedWin32WinmdManifest)" DependsOnTargets="_UnpackagedWin32MapWinmdsToManifestFiles">
     <Message Text="Generating manifest for %(_UnpackagedWin32WinmdManifest.WinMDPath)" Importance="High" />
     <!-- This target is batched and a new Exec is spawned for each entry in _UnpackagedWin32WinmdManifest. -->
-    <Exec Command="mt.exe -winmd:%(_UnpackagedWin32WinmdManifest.WinMDPath) -dll:%(_UnpackagedWin32WinmdManifest.Implementation) -out:%(_UnpackagedWin32WinmdManifest.Identity)" />
+    <Exec Command="mt.exe -winmd:%22%(_UnpackagedWin32WinmdManifest.WinMDPath)%22 -dll:%22%(_UnpackagedWin32WinmdManifest.Implementation)%22 -out:%22%(_UnpackagedWin32WinmdManifest.Identity)%22" />
     <ItemGroup>
      <!-- Emit the generated manifest into the Link inputs. Pass a metadata name that isn't used to wipe all 
           metadata because otherwise VS tries copying the manifest to the output as %(FileName).winmd. -->

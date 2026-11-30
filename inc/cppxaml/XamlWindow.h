@@ -114,7 +114,7 @@ namespace cppxaml {
         static XamlWindow& Make(std::wstring_view id, AppController* controller = nullptr) {
             XamlWindow xw(id);
             xw.m_controller = controller;
-            xw.m_getUI = [](const XamlWindow&) { return TUIElement().as<winrt::Windows::UI::Xaml::UIElement>(); };
+            xw.m_getUI = [](const XamlWindow&) { return TUIElement().template as<winrt::Windows::UI::Xaml::UIElement>(); };
             const auto& entry = s_windows.emplace(id, std::move(xw));
             return entry.first->second;
         }

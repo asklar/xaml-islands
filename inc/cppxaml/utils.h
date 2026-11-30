@@ -123,7 +123,7 @@ namespace cppxaml {
         }
         for (int i = 0; i < cppxaml::xaml::Media::VisualTreeHelper::GetChildrenCount(d); i++) {
             auto r = FindChildByName<T>(cppxaml::xaml::Media::VisualTreeHelper::GetChild(d, i), name);
-            if (r) return r.as<T>();
+            if (r) return r.template as<T>();
         }
         return nullptr;
     }

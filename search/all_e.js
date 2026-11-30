@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['textblock_0',['TextBlock',['../namespacecppxaml.html#afafed16f54ca92b64c37bff36e938a16',1,'cppxaml']]],
-  ['textbox_1',['TextBox',['../namespacecppxaml.html#a5999fdd787cca520f4f1498d29b281be',1,'cppxaml']]],
-  ['tolower_2',['tolower',['../namespacecppxaml_1_1utils.html#a0720610f7619d123b176aee97c46d566',1,'cppxaml::utils']]],
-  ['transform_3',['transform',['../namespacecppxaml_1_1utils.html#ad2df3736cb718d2b88392a4c6105d258',1,'cppxaml::utils']]],
-  ['transform_5fwith_5findex_4',['transform_with_index',['../namespacecppxaml_1_1utils.html#ade2530c1a3c7013fc9a488200c73029c',1,'cppxaml::utils']]],
-  ['typedxamlevent_5',['TypedXamlEvent',['../structcppxaml_1_1_typed_xaml_event.html',1,'cppxaml']]]
+  ['set_0',['Set',['../structcppxaml_1_1details_1_1_wrapper_t.html#aa95070f2da651e84f4fd9667ed696005',1,'cppxaml::details::WrapperT']]],
+  ['setacceleratortable_1',['SetAcceleratorTable',['../structcppxaml_1_1_xaml_window.html#ad08d63a1371710cfe3185cbd4ce8f3d6',1,'cppxaml::XamlWindow']]],
+  ['simplenotifypropertychanged_2',['SimpleNotifyPropertyChanged',['../structcppxaml_1_1_simple_notify_property_changed.html',1,'cppxaml']]],
+  ['stackpanel_3',['StackPanel',['../namespacecppxaml.html#a4f19238f531dcc396954a81f0dbc75b1',1,'cppxaml::StackPanel()'],['../index.html#autotoc_md8',1,'StackPanel']]],
+  ['state_20change_20notifications_4',['Visual State change notifications',['../index.html#autotoc_md14',1,'']]],
+  ['style_20programming_5',['Builder-style programming',['../index.html#autotoc_md6',1,'']]]
 ];

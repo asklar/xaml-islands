@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['textblock_0',['TextBlock',['../namespacecppxaml.html#afafed16f54ca92b64c37bff36e938a16',1,'cppxaml']]],
+  ['textblock_0',['TextBlock',['../namespacecppxaml.html#a8f5d65e9c02cd1910e1215cbb553ecde',1,'cppxaml']]],
   ['textbox_1',['TextBox',['../namespacecppxaml.html#a5999fdd787cca520f4f1498d29b281be',1,'cppxaml']]],
   ['tolower_2',['tolower',['../namespacecppxaml_1_1utils.html#a0720610f7619d123b176aee97c46d566',1,'cppxaml::utils']]],
   ['transform_3',['transform',['../namespacecppxaml_1_1utils.html#ad2df3736cb718d2b88392a4c6105d258',1,'cppxaml::utils']]],

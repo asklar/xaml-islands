@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['set_0',['Set',['../structcppxaml_1_1details_1_1_wrapper_t.html#aa95070f2da651e84f4fd9667ed696005',1,'cppxaml::details::WrapperT']]],
-  ['setacceleratortable_1',['SetAcceleratorTable',['../structcppxaml_1_1_xaml_window.html#ad08d63a1371710cfe3185cbd4ce8f3d6',1,'cppxaml::XamlWindow']]],
-  ['simplenotifypropertychanged_2',['SimpleNotifyPropertyChanged',['../structcppxaml_1_1_simple_notify_property_changed.html',1,'cppxaml']]],
-  ['stackpanel_3',['StackPanel',['../namespacecppxaml.html#a4f19238f531dcc396954a81f0dbc75b1',1,'cppxaml']]]
+  ['raisepropertychanged_0',['RaisePropertyChanged',['../structcppxaml_1_1_simple_notify_property_changed.html#ade150fab4ab5498eafec1d11984d06c8',1,'cppxaml::SimpleNotifyPropertyChanged']]],
+  ['runloop_1',['RunLoop',['../structcppxaml_1_1_xaml_window.html#ab744fd56f45f6e30ebb02d178f9e6161',1,'cppxaml::XamlWindow']]]
 ];
